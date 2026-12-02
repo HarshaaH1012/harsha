@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Harshavardhana H, an engineering student exploring web development, AI, and creative technology.">
+  <title>Harshavardhana H | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#about" aria-label="Go to home">H<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#hobbies">Hobbies</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="about">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="status-dot"></span> Welcome to my portfolio</p>
+        <span class="branch-badge" id="branch"></span>
+        <h1>Hi, I'm <span id="name-highlight"></span><span class="accent">.</span></h1>
+        <p class="hero-bio" id="bio"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#hobbies">My interests</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit-core">H<span>.</span></div>
+        <span class="float-tag tag-code">&lt;/&gt;</span>
+        <span class="float-tag tag-spark">✳</span>
+        <span class="float-tag tag-ai">AI + IDEAS</span>
+      </div>
+      <a class="scroll-cue" href="#skills"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Skills &amp; <span class="accent">tools</span></h2>
+        <p>A growing toolkit for turning ideas into useful things.</p>
+      </div>
+      <div class="skills-list" id="skills-list"></div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW THINGS I'VE MADE</p>
+        <h2>Selected <span class="accent">projects</span></h2>
+        <p>Small experiments, practical builds, and ideas in progress.</p>
+      </div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <section class="section container" id="hobbies">
+      <div class="section-heading">
+        <p class="eyebrow">BEYOND THE SCREEN</p>
+        <h2>Hobbies &amp; <span class="accent">interests</span></h2>
+        <p>The things that keep me curious, creative, and inspired.</p>
+      </div>
+      <div class="hobbies-list" id="hobbies-list"></div>
+      <div class="add-hobby-panel">
+        <label for="hobby-input">Have another interest to add?</label>
+        <div class="add-hobby-controls">
+          <input id="hobby-input" type="text" placeholder="Try: 🎸 Guitar" maxlength="50">
+          <button class="button button-primary" id="add-hobby-button" type="button">+ Add Hobby</button>
+        </div>
+        <p class="input-hint" id="hobby-feedback" aria-live="polite">Type a hobby and add it to the list.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand footer-brand" href="#about" id="footer-name"></a>
+        <p>Curious today. Building for tomorrow.</p>
+      </div>
+      <div class="social-links">
+        <a id="github-link" href="#" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a id="linkedin-link" href="#" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="copyright">© <span id="year"></span> <span id="copyright-name"></span>. Made with curiosity.</p>
+    </div>
+  </footer>
+</body>
+</html>
